@@ -2,7 +2,7 @@
   "format_version": 2,
   "header": {
     "name": "Mifjpn Footsteps (Bedrock)",
-    "description": "Standalone 1ch mono block-surface footsteps (step.*) OGG resource pack for Minecraft Bedrock 1.26+ (MIT)",
+    "description": "Standalone 1ch mono block-surface footsteps resource pack with 3-tier phase-dispersed randomness for Minecraft Bedrock 1.26+ & GeyserMC",
     "uuid": "d06a6981-2b9c-5797-925b-18ff41cc464e",
     "version": [
       1,
