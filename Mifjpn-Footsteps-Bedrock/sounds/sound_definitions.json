@@ -1,0 +1,373 @@
+{
+  "format_version": "1.20.20",
+  "sound_definitions": {
+    "step.amethyst_block": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.amethyst_cluster": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.ancient_debris": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.anvil": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.azalea": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.azalea_leaves": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.bamboo": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.bamboo_wood": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.bamboo_wood_hanging_sign": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.basalt": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.big_dripleaf": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.bone_block": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.calcite": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.candle": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.cave_vines": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.chain": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.cherry_leaves": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.cherry_wood": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.cherry_wood_hanging_sign": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.chiseled_bookshelf": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.cloth": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.cobweb": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.copper": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.copper_bulb": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.copper_grate": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.coral": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.creaking_heart": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.decorated_pot": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.deepslate": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.deepslate_bricks": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.deepslate_tiles": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.dirt_with_roots": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.dripstone_block": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.frog_spawn": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.froglight": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.grass": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.gravel": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.hanging_roots": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.hanging_sign": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.heavy_core": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.honey_block": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.iron": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.ladder": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.leaf_litter": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.mangrove_roots": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.metal": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.moss": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.mud": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.mud_bricks": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.muddy_mangrove_roots": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nether_brick": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nether_gold_ore": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nether_sprouts": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nether_wart": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nether_wood": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nether_wood_hanging_sign": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.netherite": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.netherrack": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.nyllium": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.packed_mud": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.pale_hanging_moss": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.pink_petals": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.pointed_dripstone": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.powder_snow": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.resin": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.resin_bricks": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.roots": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sand": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.scaffolding": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sculk": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sculk_catalyst": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sculk_sensor": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sculk_shrieker": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sculk_vein": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.shroomlight": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.slime": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.snow": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.soul_sand": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.soul_soil": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sponge": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.spore_blossom": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.stem": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.stone": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.suspicious_gravel": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.suspicious_sand": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.sweet_berry_bush": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.tuff": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.tuff_bricks": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.vines": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.web": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.wet_sponge": {
+      "category": "player",
+      "sounds": []
+    },
+    "step.wood": {
+      "category": "player",
+      "sounds": []
+    }
+  }
+}
