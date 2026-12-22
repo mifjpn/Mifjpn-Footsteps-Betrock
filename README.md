@@ -86,6 +86,9 @@ Mifjpn-Footsteps-Bedrock/
 - **純粋な歩行音のみ・他パックと併用可能**: 1chモノラル `.ogg` のみを収録し、水音・着地音・防具音・テクスチャ・UIの変更を含まないため、シェーダーや3Dリソースパックとも競合しません。
 
 ---
+## License & Attribution
+
+Pack architecture, definitions, and phase-dispersed remaster are licensed under the [MIT License](https://github.com/mifjpn/Mifjpn-Footsteps-Betrock/blob/main/LICENSE) — Copyright (c) 2026 mifjpn. See [`LICENSE`](https://github.com/mifjpn/Mifjpn-Footsteps-Betrock/blob/main/LICENSE) for open audio attribution notices (CC0 1.0 / CC BY 4.0 / pre-1.15 MIT).
 
 ## License & Attribution
 
