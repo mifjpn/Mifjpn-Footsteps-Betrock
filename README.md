@@ -89,7 +89,3 @@ Mifjpn-Footsteps-Bedrock/
 ## License & Attribution
 
 Pack architecture, definitions, and phase-dispersed remaster are licensed under the [MIT License](https://github.com/mifjpn/Mifjpn-Footsteps-Betrock/blob/main/LICENSE) — Copyright (c) 2026 mifjpn. See [`LICENSE`](https://github.com/mifjpn/Mifjpn-Footsteps-Betrock/blob/main/LICENSE) for open audio attribution notices (CC0 1.0 / CC BY 4.0 / pre-1.15 MIT).
-
-## License & Attribution
-
-Pack architecture, definitions, and phase-dispersed remaster under the [MIT License](LICENSE) — Copyright (c) 2026 Alpha (mifjpn). See [`LICENSE`](LICENSE) for third-party open audio attributions (CC0 1.0 / CC BY 4.0 / pre-1.15 MIT).
