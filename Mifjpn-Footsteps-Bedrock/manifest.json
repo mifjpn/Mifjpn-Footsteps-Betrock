@@ -2,7 +2,7 @@
   "format_version": 2,
   "header": {
     "name": "Mifjpn Footsteps (Bedrock)",
-    "description": "Standalone block-surface footsteps (step.*) resource pack for Minecraft Bedrock 1.26+ (MIT)",
+    "description": "Standalone block-surface footsteps (step.*) OGG resource pack for Minecraft Bedrock 1.26+ (MIT)",
     "uuid": "d06a6981-2b9c-5797-925b-18ff41cc464e",
     "version": [
       1,
@@ -18,7 +18,7 @@
   "modules": [
     {
       "type": "resources",
-      "description": "Pure step.* Footstep Audio",
+      "description": "Pure step.* Walking OGG Audio Only",
       "uuid": "928c13fb-d001-520a-9194-905915128b63",
       "version": [
         1,
